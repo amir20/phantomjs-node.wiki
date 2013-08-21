@@ -18,3 +18,5 @@ phantom.create (ph) ->
         console.log "Page title is " + result
         ph.exit()
 ```
+
+You can use all available settings properties from [WebPage API](https://github.com/ariya/phantomjs/wiki/API-Reference-WebPage#settings-object) specified through the point like `"settings.loadImages", true` or `"settings.javascriptEnabled", false`
