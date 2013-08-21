@@ -4,7 +4,9 @@ Welcome to the phantomjs-node wiki!
 
 This property stores various settings of the web page. Initially we creating an empty page by **ph.createPageand** specify its properties **(page.set)** and after that open a page in it **page.open**.
 
-    phantom = require("phantom")
+
+```coffeescript
+phantom = require("phantom")
 
     phantom.create (ph) ->
       ph.createPage (page) ->
@@ -15,4 +17,4 @@ This property stores various settings of the web page. Initially we creating an 
       ), (result) ->
         console.log "Page title is " + result
         ph.exit()
-
+```
