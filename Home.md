@@ -7,10 +7,11 @@ This property stores various settings of the web page. Initially we creating an 
 
 ```coffeescript
 phantom = require("phantom")
+userAgent = "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/28.0.1500.71 Safari/537.36"
 
 phantom.create (ph) ->
   ph.createPage (page) ->
-    page.set "settings.userAgent", "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/28.0.1500.71 Safari/537.36"
+    page.set "settings.userAgent", userAgent
     page.open "http://www.google.com", (status) ->
       page.evaluate (->
         document.title
