@@ -73,6 +73,38 @@ _page.open("http://www.google.com", function (status) {
 })
 ```
 
+### Evaluating pages
+In order to interact with the PhantomJS page contents, use `page.evaluate(callback, [callback], [param])`.
+The execution is sandboxed, the web page has no access to the phantom object and it can't probe its own setting (see [docs](https://github.com/ariya/phantomjs/wiki/API-Reference-WebPage#evaluatefunction-arg1-arg2--object)). The first `callback` is used to interact with the page, but since the execution is sandboxed if you need to pass arguments to it, you must add them as arguments of the `evaluate` call (only JSON-serializable arguments can be passed to the function).
+
+Examples:
+```javascript
+_page.evaluate(function() {
+    var title = document.querySelector("title").innerText
+    console.log("The page title is "+title)
+    //NOTE: this will be logged by the virtual page, 
+    //i.e. in order to see it you need to set onConsoleMessage
+})
+
+_page.evaluate(function(selector) {
+    var text = document.querySelector(selector).innerText
+    console.log(selector + " contains the following text: "+text)
+}, "title")
+
+_page.evaluate(
+    function(selector) {
+        var text = document.querySelector(selector).innerText
+        return text
+    }
+  , function(result) {
+        //this is not executed in the virtual page context (not sandboxed!)
+        //this log will be printed in the Node console
+        console.log(The selector contains the following text: "+result)
+    }
+  , "title"
+)
+```
+
 ### Page settings (callbacks, properties)
 As previously mentioned, because of the async nature of this bridge everything has to be done via callbacks. Here are some examples of [properties and callbacks](https://github.com/ariya/phantomjs/wiki/API-Reference-WebPage#properties-list):
 
