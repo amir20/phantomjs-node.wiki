@@ -99,7 +99,7 @@ _page.evaluate(
   , function(result) {
         //this is not executed in the virtual page context (not sandboxed!)
         //this log will be printed in the Node console
-        console.log(The selector contains the following text: "+result)
+        console.log("The selector contains the following text: "+result)
     }
   , "title"
 )
