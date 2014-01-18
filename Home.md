@@ -2,7 +2,7 @@ This node module acts as a bridge between [PhantomJS](http://phantomjs.org/) and
 
 ## Setup
 ### Requirements
-PhantomJS must be installed and available in the [PATH](http://en.wikipedia.org/wiki/PATH_(variable)) environment variable. In other words, typing `phantomjs` in a Terminal should start PhantomJS. 
+PhantomJS must be installed and available in the <a href="http://en.wikipedia.org/wiki/PATH_(variable)">PATH</a> environment variable. In other words, typing `phantomjs` in a Terminal should start PhantomJS. 
 
 **OSX users**
 XCode Command Line Tools must be installed. If you haven't already, simply install XCode through the App Store, then install the [command line tools](http://stackoverflow.com/questions/6767481/where-can-i-find-make-program-for-mac-os-x-lion).
