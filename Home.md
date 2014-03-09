@@ -89,7 +89,7 @@ _page.evaluate(function() {
 _page.evaluate(function(selector) {
     var text = document.querySelector(selector).innerText
     console.log(selector + " contains the following text: "+text)
-}, "title")
+}, function(err) {}, "title")
 
 _page.evaluate(
     function(selector) {
