@@ -108,7 +108,7 @@ _page.evaluate(
 ### Page settings (callbacks, properties)
 As previously mentioned, because of the async nature of this bridge everything has to be done via callbacks. Here are some examples of [properties and callbacks](https://github.com/ariya/phantomjs/wiki/API-Reference-WebPage#properties-list):
 
-**NOTE:** there are known issues with `page.set('onConsoleMessage'...)` so it is probably better to use `page.onConsoleMessage(function(msg) { ... })`. This new API was added around version 0.6.5. See: https://github.com/sgentle/phantomjs-node/pull/175
+**NOTE:** there are known issues with `page.set('onConsoleMessage'...)` so it is probably better to use `page.onConsoleMessage(function(msg) { ... })`. This new API was added in version 0.6.4. See: https://github.com/sgentle/phantomjs-node/pull/175
 
 ```javascript
 _page.set('viewportSize', { width: 1920, height: 1080 }, function (result) {
