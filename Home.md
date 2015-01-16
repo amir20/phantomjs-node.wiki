@@ -18,7 +18,7 @@ Phantomjs-node is called `phantom` in the NPM repository. In order to install th
 The module will be compiled, hence compiling tools are needed. Furthermore, if the Operating System changes (e.g. Windows and OSX), the module has to be recompiled (reinstalled).
 
 ## Usage
-You can use _almost_ all the methods listed on the [PhantomJS API page](https://github.com/ariya/phantomjs/wiki/API-Reference). Due to the async nature of the bridge, some things have changed, though:
+You can use _almost_ all the methods listed on the [PhantomJS API page](http://phantomjs.org/api/). Due to the async nature of the bridge, some things have changed, though:
 
 * Return values (i.e. of `page.evaluate`) are returned in a callback instead
 * `page.render()` takes a callback so you can tell when it's done writing the file
