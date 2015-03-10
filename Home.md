@@ -8,7 +8,7 @@ PhantomJS must be installed and available in the <a href="http://en.wikipedia.or
 XCode Command Line Tools must be installed. If you haven't already, simply install XCode through the App Store, then install the [command line tools](http://stackoverflow.com/questions/6767481/where-can-i-find-make-program-for-mac-os-x-lion).
 
 ### Compatibility
-Phantomjs-node supports PhantomJS 1.3 and newer. At the moment of writing, it works perfectly with PhantomJS 1.9.1 (latest).
+Phantomjs-node supports PhantomJS 1.3 and newer. At the moment of writing, it works perfectly with PhantomJS 1.9.1 (2.0 is the latest).
 
 ### Installation
 Phantomjs-node is called `phantom` in the NPM repository. In order to install the module use:
